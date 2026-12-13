@@ -1028,6 +1028,11 @@
       transition: opacity 0.2s;
     }
     .footer-copy a:hover { opacity: 1; }
+    .footer-built { margin: 0; padding-bottom: 1.25rem; text-align: center; }
+    .footer-built a { display: inline-flex; align-items: center; gap: 0.6em; min-height: 44px; font-family: var(--font-body); font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--frost); opacity: 0.5; text-decoration: none; transition: opacity 0.25s ease; }
+    .footer-built svg { color: var(--hay); }
+    @media (max-width: 700px) { .footer-built { padding-bottom: 5.5rem; } }
+    .footer-built a:hover, .footer-built a:focus-visible { opacity: 1; }
 
     /* ─── RESPONSIVE ─────────────────────────────────────────────── */
     @media (max-width: 900px) {
@@ -1377,6 +1382,7 @@
       <span class="footer-copy">&copy; 2024 Goody's Lawn Care &middot; Coeur d'Alene, ID</span>
       <span class="footer-copy">Licensed &amp; Insured &middot; <a href="/privacy.html">Privacy Policy</a> &middot; <a href="/terms.html">Terms &amp; Conditions</a> &middot; <a href="/sms-consent.html">SMS Consent</a></span>
     </div>
+    <p class="footer-built"><a href="https://broadheadautomations.com" target="_blank" rel="noopener"><svg width="11" height="14" viewBox="0 0 120 146" aria-hidden="true" style="width:1.1em;height:auto;flex:none;"><path fill="currentColor" fill-rule="evenodd" d="M60 6 13 124l1 6h28q10 0 13 10V6ZM51 58 31 116h18ZM60 6l47 118-1 6H78q-10 0-13 10V6ZM69 58l20 58H71Z"/></svg><span>Built by Broadhead Automations</span></a></p>
   </footer>
 
   <script>
